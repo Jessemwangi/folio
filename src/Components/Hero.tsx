@@ -1,7 +1,7 @@
 // src/components/Hero.tsx
 const Hero = () => {
   return (
-    <section id="home" className="py-20 relative overflow-hidden">
+    <section id="home" className="py-12 lg:py-20 relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-r from-blue-50/50 to-purple-50/50 dark:from-blue-950/20 dark:to-purple-950/20 -z-10"></div>
       
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -12,49 +12,42 @@ const Hero = () => {
             <h1 className="text-5xl lg:text-7xl font-bold bg-gradient-to-r from-gray-900 to-gray-600 pb-5 dark:from-white dark:to-gray-300 bg-clip-text text-transparent">
               Jesse Mwangi
             </h1>
-            <p className="text-2xl lg:text-3xl text-blue-600 dark:text-blue-400 font-semibold">
-              Senior Full-Stack Developer
+            <p className="text-xl lg:text-2xl text-blue-600 dark:text-blue-400 font-semibold">
+              <span className="whitespace-nowrap">Technical Lead</span> · <span className="whitespace-nowrap">Solutions Architect</span> · <span className="whitespace-nowrap">Full-Stack Developer</span>
             </p>
-            <div className="flex flex-wrap justify-center lg:justify-start gap-2 text-sm font-medium">
-              <span className="px-3 py-1 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300 rounded-full">
-                10+ Years Experience
-              </span>
-              <span className="px-3 py-1 bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300 rounded-full">
-                Team Leadership
-              </span>
-              <span className="px-3 py-1 bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300 rounded-full">
-                Enterprise Solutions
-              </span>
-            </div>
           </div>
 
           <div className="space-y-4">
-            <p className="text-xl text-gray-700 dark:text-gray-300 leading-relaxed">
-              <span className="font-semibold text-gray-900 dark:text-white">Architecting enterprise-grade solutions</span> with 
-              Node.js, TypeScript, React, and .NET Core. I lead development teams, optimize database performance, 
-              and integrate complex systems including payment gateways , health and government platforms.
+            <p className="text-lg lg:text-xl text-gray-700 dark:text-gray-300 leading-relaxed">
+              I turn business requirements into production systems, from architecture and delivery
+              to deployment, using full-stack engineering and AI-assisted development.
             </p>
-            
-            <div className="grid grid-cols-2 gap-4 text-center lg:text-left">
-              <div className="space-y-1">
-                <p className="text-2xl font-bold text-blue-600 dark:text-blue-400">50+</p>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Projects Delivered</p>
-              </div>
-              <div className="space-y-1">
-                <p className="text-2xl font-bold text-purple-600 dark:text-purple-400">5+</p>
-                <p className="text-sm text-gray-600 dark:text-gray-400">Team Members Led</p>
-              </div>
-            </div>
+
+            <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
+              <li><span className="font-semibold text-gray-900 dark:text-gray-100">Now:</span> Technical Lead (part-time), MedTale UK</li>
+              <li>Founder &amp; CTO, TechSynergy · Researcher, PaxVal</li>
+              <li>Helsinki, Finland</li>
+            </ul>
           </div>
 
           <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
             <a 
               href="#projects" 
-              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-center"
+              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl text-center"
             >
-              View My Work
+              View Projects
             </a>
-            <div className="flex justify-center lg:justify-start gap-3">
+            <a
+              href="/Jesse_Mwangi_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-blue-600 text-blue-600 dark:border-blue-400 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-950/40 font-semibold py-3 px-8 rounded-lg transition-colors duration-300 text-center"
+            >
+              Download CV
+            </a>
+          </div>
+
+          <div className="flex justify-center lg:justify-start gap-3">
               <a 
                 href="https://github.com/Jessemwangi" 
                 target="_blank" 
@@ -67,7 +60,7 @@ const Hero = () => {
                 GitHub
               </a>
               <a 
-                href="https://www.linkedin.com/in/jessemwangi" 
+                href="https://www.linkedin.com/in/jesse-mwangi/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 group"
@@ -77,43 +70,25 @@ const Hero = () => {
                 </svg>
                 LinkedIn
               </a>
-            </div>
-          </div>
-
-          {/* Tech stack preview */}
-          <div className="pt-4 border-t border-gray-200 dark:border-gray-700">
-            <p className="text-sm text-gray-600 dark:text-gray-400 mb-3 font-medium">Core Technologies:</p>
-            <div className="flex flex-wrap justify-center lg:justify-start gap-2">
-              {['Node.js', 'TypeScript', 'React', '.NET Core', 'SQL Server', 'MongoDB', 'Azure'].map((tech) => (
-                <span key={tech} className="px-2 py-1 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 text-xs font-medium rounded border">
-                  {tech}
-                </span>
-              ))}
-            </div>
           </div>
         </div>
+
 
         {/* Right Column: Enhanced Image - Taller to match content */}
         <div className="flex justify-center lg:justify-end">
           <div className="relative">
-            <div className="relative w-72 h-96 lg:w-96 lg:h-[32rem]">
+            <div className="relative w-64 h-80 sm:w-72 sm:h-96 lg:w-96 lg:h-[32rem]">
               <img 
-                src="/assets/jessemwangi.png" 
-                alt="Jesse Mwangi - Senior Full-Stack Developer" 
+                src="/assets/jesse-portrait.jpg" 
+                alt="Portrait of Jesse Mwangi" 
+                width={720}
+                height={900}
                 className="w-full h-full rounded-2xl object-cover shadow-2xl"
               />
               
               {/* Floating elements for visual interest */}
               <div className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-20 animate-pulse"></div>
               <div className="absolute -bottom-4 -left-4 w-16 h-16 bg-gradient-to-r from-green-500 to-blue-500 rounded-full opacity-20 animate-pulse delay-1000"></div>
-              
-              {/* Achievement badges */}
-              <div className="absolute -top-2 left-4 bg-white dark:bg-gray-800 px-3 py-1 rounded-full shadow-lg border">
-                <span className="text-xs font-semibold text-blue-600 dark:text-blue-400">💼 Team Lead</span>
-              </div>
-              <div className="absolute -bottom-2 right-4 bg-white dark:bg-gray-800 px-3 py-1 rounded-full shadow-lg border">
-                <span className="text-xs font-semibold text-green-600 dark:text-green-400">🚀 10+ Years</span>
-              </div>
             </div>
           </div>
         </div>
