@@ -23,6 +23,7 @@ export const projects: IProject[] = [
     note: "Assessment, validation and admin-dashboard work is in progress.",
     stack: ["Docker", "GitHub Actions", "Java / Spring Boot", "RabbitMQ", "Hetzner"],
     image: "/assets/MedTale_500px-01.png",
+    imageFit: "contain",
     liveSiteUrl: "https://med-tale.com/",
   },
   {
@@ -43,7 +44,7 @@ export const projects: IProject[] = [
       "Set the team's engineering practice: Git workflow, code review, Jest/Supertest tests and Husky pre-commit checks.",
     ],
     stack: ["Node.js", "TypeScript", "Strapi", "PostgreSQL", "React / Next.js"],
-    image: "/assets/techsynergy_wide.png",
+    image: "/assets/techsynergy_wide.jpg",
     liveSiteUrl: "https://techsynergy.io",
   },
   {
@@ -95,7 +96,7 @@ export const projects: IProject[] = [
       "Delivered the Tanzania branch website alongside the main site.",
     ],
     stack: ["React", "TypeScript", "Vite", "Strapi", "PostgreSQL"],
-    image: "/assets/ujuzi_wide.png",
+    image: "/assets/ujuzi_wide.jpg",
     liveSiteUrl: "https://ujuzi.io",
     learnerUrl: "https://learn.ujuzi.io/",
     adminUrl: "https://admin.ujuzi.io/",
@@ -141,7 +142,7 @@ export const projects: IProject[] = [
       "Put the core logic in SQL Server stored procedures, views, functions and triggers.",
     ],
     stack: ["C#", "VB.NET", "ASP.NET", "Entity Framework", "SQL Server"],
-    image: "/assets/jobs.png",
+    image: "/assets/jobs.jpg",
     liveSiteUrl: "https://jobs.uasingishu.go.ke/",
   },
   {
@@ -170,7 +171,7 @@ export const projects: IProject[] = [
     description:
       "A recipe-sharing app where users sign in with Google, add recipes, rate them and comment. It has no custom back end: React talks to Firestore directly through the SDK, and access is enforced with Firestore Security Rules.",
     stack: ["React", "Firebase Auth", "Firestore", "Security Rules", "MUI"],
-    image: "/assets/recipe.png",
+    image: "/assets/recipe.jpg",
     liveSiteUrl: "https://taste-it.vercel.app/",
     sourceCodeUrl: `${gitUrl}/TasteIT`,
   },
@@ -181,7 +182,7 @@ export const projects: IProject[] = [
     description:
       "A news platform for publishing articles across categories, with user authentication, content editing and image uploads.",
     stack: ["React", "Node.js", "Express", "MongoDB", "REST API"],
-    image: "/assets/beinformed.png",
+    image: "/assets/beinformed.jpg",
     liveSiteUrl: "https://beinformed.onrender.com/",
     sourceCodeUrl: `${gitUrl}/beinformed`,
   },

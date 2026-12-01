@@ -13,6 +13,7 @@ export interface IProject {
   description: string;
   stack: string[];
   image: string;
+  imageFit?: "cover" | "contain";
   category: ProjectCategory;
 
   // Case-study fields (all optional so earlier work can stay short)
