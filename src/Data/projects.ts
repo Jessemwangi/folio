@@ -169,7 +169,7 @@ export const projects: IProject[] = [
     name: "Recipe Sharing App (TasteIT)",
     category: "earlier",
     description:
-      "A recipe-sharing app where users sign in with Google, add recipes, rate them and comment. It has no custom back end: React talks to Firestore directly through the SDK, and access is enforced with Firestore Security Rules.",
+      "Google sign-in, recipe sharing, ratings and comments. No custom back end: React talks to Firestore directly through the SDK, and access is enforced with Firestore Security Rules.",
     stack: ["React", "Firebase Auth", "Firestore", "Security Rules", "MUI"],
     image: "/assets/recipe.jpg",
     liveSiteUrl: "https://taste-it.vercel.app/",
@@ -195,5 +195,16 @@ export const projects: IProject[] = [
     stack: ["C#", ".NET", "REST API", "Entity Framework", "Swagger"],
     image: "/assets/endpoints.jpg",
     sourceCodeUrl: `${gitUrl}/Bookmark`,
+  },
+  {
+    id: 11,
+    name: "Task Manager",
+    category: "earlier",
+    description:
+      "A small agile project-management MVP with backlog, ongoing and completed columns; tasks move between them by drag and drop or controls.",
+    stack: ["React", "TypeScript", "MUI", "react-beautiful-dnd"],
+    image: "/assets/projectmanager.jpg",
+    liveSiteUrl: "https://projectmanger.onrender.com/",
+    sourceCodeUrl: `${gitUrl}/ProjectManager`,
   },
 ];
