@@ -109,26 +109,6 @@ export const projects: IProject[] = [
     },
   },
   {
-    id: 1,
-    name: "Hillrock Resource",
-    category: "featured",
-    status: "paused",
-    period: "Oct 2024 – Aug 2026",
-    role: "Full-stack developer (remote)",
-    description:
-      "An HR consulting platform for a Kenya-based company, with a public website and an admin dashboard that includes job posting. A remote engagement, currently paused by the client for financial reasons.",
-    challenge:
-      "Give a Kenya-based HR consulting firm a public website and an admin dashboard to publish and manage job posts.",
-    contributions: [
-      "Built the public site and the admin dashboard with Next.js and TypeScript.",
-      "Used MongoDB for data and Cloudinary for media.",
-    ],
-    stack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS", "Cloudinary"],
-    image: "/assets/hillrock_wide.png",
-    liveSiteUrl: "https://www.hillrockresource.co.ke",
-    sourceCodeUrl: `${gitUrl}/hillRock`,
-  },
-  {
     id: 2,
     name: "County Jobs & Recruitment Portal",
     category: "featured",
@@ -165,6 +145,26 @@ export const projects: IProject[] = [
     stack: ["React", "Vite", "TypeScript", "MUI", "jsPDF"],
     image: "/assets/unelma-pay.jpg",
     liveSiteUrl: "https://unelmapay.com.np/login",
+  },
+  {
+    id: 1,
+    name: "Hillrock Resource",
+    category: "featured",
+    status: "paused",
+    period: "Oct 2024 – Aug 2026",
+    role: "Full-stack developer (remote)",
+    description:
+      "An HR consulting platform for a Kenya-based company, with a public website and an admin dashboard that includes job posting. A remote engagement, currently paused by the client for financial reasons.",
+    challenge:
+      "Give a Kenya-based HR consulting firm a public website and an admin dashboard to publish and manage job posts.",
+    contributions: [
+      "Built the public site and the admin dashboard with Next.js and TypeScript.",
+      "Used MongoDB for data and Cloudinary for media.",
+    ],
+    stack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS", "Cloudinary"],
+    image: "/assets/hillrock_wide.png",
+    liveSiteUrl: "https://www.hillrockresource.co.ke",
+    sourceCodeUrl: `${gitUrl}/hillRock`,
   },
   {
     id: 10,
