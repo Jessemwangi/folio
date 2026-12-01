@@ -25,7 +25,7 @@ const Footer: React.FC = () => {
             </svg>
           </a>
           <a 
-            href="https://www.linkedin.com/in/jesse-mwangi"
+            href="https://www.linkedin.com/in/jesse-mwangi/"
             target="_blank" 
             rel="noopener noreferrer"
             aria-label="LinkedIn Profile"

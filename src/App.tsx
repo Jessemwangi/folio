@@ -1,4 +1,5 @@
 import Contact from "./Components/Contact"
+import About from "./Components/About"
 import Footer from "./Components/Footer"
 import Header from "./Components/Header"
 import Hero from "./Components/Hero"
@@ -18,6 +19,7 @@ function App() {
           <ProjectsList />
           <HowIDeliver />
           <WorkingWithAI />
+          <About />
           <Contact />
       </main>
       <Footer />

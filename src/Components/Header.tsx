@@ -33,6 +33,12 @@ const Header: React.FC = () => {
               AI
             </a>
             <a
+              href="#about"
+              className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+            >
+              About
+            </a>
+            <a
               href="#contact"
               className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
             >
