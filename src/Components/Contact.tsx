@@ -11,12 +11,20 @@ const Contact = () => {
           leadership or consulting work. The quickest way to reach me is email.
         </p>
 
-        <a
-          href="mailto:jessejzee@gmail.com"
-          className="text-xl sm:text-2xl font-semibold text-blue-600 dark:text-blue-400 hover:underline break-all"
-        >
-          jessejzee@gmail.com
-        </a>
+        <div className="flex flex-col items-center gap-2">
+          <a
+            href="mailto:jessejzee@gmail.com"
+            className="text-xl sm:text-2xl font-semibold text-blue-600 dark:text-blue-400 hover:underline break-all"
+          >
+            jessejzee@gmail.com
+          </a>
+          <a
+            href="mailto:jesse@techsynergy.io"
+            className="text-xl sm:text-2xl font-semibold text-blue-600 dark:text-blue-400 hover:underline break-all"
+          >
+            jesse@techsynergy.io
+          </a>
+        </div>
 
         <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
           <a
