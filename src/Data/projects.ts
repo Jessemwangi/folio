@@ -20,9 +20,10 @@ export const projects: IProject[] = [
       "Prepared the validation documentation and review the vendor's OQ/PQ.",
       "Coordinate fixes and releases with the external team across time zones.",
     ],
-    note: "Assessment and validation work is in progress.",
+    note: "Assessment, validation and admin-dashboard work is in progress.",
     stack: ["Docker", "GitHub Actions", "Java / Spring Boot", "RabbitMQ", "Hetzner"],
     image: "/assets/MedTale_500px-01.png",
+    liveSiteUrl: "https://med-tale.com/",
   },
   {
     id: 6,
@@ -83,14 +84,15 @@ export const projects: IProject[] = [
     name: "Ujuzi STEMEX",
     category: "featured",
     status: "live",
-    role: "Full-stack developer",
+    role: "Full-stack developer (built every component)",
     description:
-      "A STEM-education platform built around design thinking and hands-on learning kits: a guardian app for subscriptions and students, a learner app for courses and device documentation, an admin dashboard and a Strapi back end.",
+      "A STEM-education platform built around design thinking and hands-on learning kits: a guardian app for subscriptions and students, a learner app for courses and device documentation, an admin dashboard and a Strapi back end. Also runs as a Tanzania branch site.",
     challenge:
-      "Give a STEM-education business one system for guardians, learners and administrators.",
+      "Give a STEM-education business one system for guardians, learners and administrators, in more than one country.",
     contributions: [
-      "Built the guardian, learner and admin front ends in React and TypeScript.",
-      "Set up the Strapi and PostgreSQL back end that serves all three apps.",
+      "Built the whole platform myself: the guardian, learner and admin front ends in React and TypeScript.",
+      "Built the Strapi and PostgreSQL back end that serves all three apps.",
+      "Delivered the Tanzania branch website alongside the main site.",
     ],
     stack: ["React", "TypeScript", "Vite", "Strapi", "PostgreSQL"],
     image: "/assets/ujuzi_wide.png",
@@ -98,6 +100,7 @@ export const projects: IProject[] = [
     learnerUrl: "https://learn.ujuzi.io/",
     adminUrl: "https://admin.ujuzi.io/",
     backendUrl: "https://api.ujuzi.io/",
+    extraLinks: [{ label: "Tanzania site", url: "https://tz.ujuzi.io/" }],
     sourceCode: {
       guardian: `${gitUrl}/UjuziSchool`,
       learner: `${gitUrl}/ujuziLearn`,
@@ -121,6 +124,7 @@ export const projects: IProject[] = [
     stack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS", "Cloudinary"],
     image: "/assets/hillrock_wide.png",
     liveSiteUrl: "https://www.hillrockresource.co.ke",
+    sourceCodeUrl: `${gitUrl}/hillRock`,
   },
   {
     id: 2,
@@ -139,6 +143,36 @@ export const projects: IProject[] = [
     stack: ["C#", "VB.NET", "ASP.NET", "Entity Framework", "SQL Server"],
     image: "/assets/jobs.png",
     liveSiteUrl: "https://jobs.uasingishu.go.ke/",
+  },
+  {
+    id: 9,
+    name: "Unelma Pay",
+    category: "featured",
+    status: "live",
+    period: "Jan 2023 – Dec 2025",
+    role: "Intern, then freelance full-stack developer, Unelma Platforms",
+    description:
+      "A digital-wallet and bill-payment platform for Unelma Platforms. I designed the database and APIs as an intern, then built front-end features as a freelancer.",
+    challenge:
+      "Let users hold a wallet, pay bills and manage their account from one web platform.",
+    contributions: [
+      "Designed the database and APIs as an intern (Jan – Apr 2023).",
+      "Built front-end features in React, Vite, TypeScript and MUI as a freelancer, including PDF generation with jsPDF.",
+    ],
+    stack: ["React", "Vite", "TypeScript", "MUI", "jsPDF"],
+    image: "/assets/unelma-pay.png",
+    liveSiteUrl: "https://unelmapay.com.np/login",
+  },
+  {
+    id: 10,
+    name: "Recipe Sharing App (TasteIT)",
+    category: "earlier",
+    description:
+      "A recipe-sharing app where users sign in with Google, add recipes, rate them and comment. It has no custom back end: React talks to Firestore directly through the SDK, and access is enforced with Firestore Security Rules.",
+    stack: ["React", "Firebase Auth", "Firestore", "Security Rules", "MUI"],
+    image: "/assets/recipe.png",
+    liveSiteUrl: "https://taste-it.vercel.app/",
+    sourceCodeUrl: `${gitUrl}/TasteIT`,
   },
   {
     id: 4,

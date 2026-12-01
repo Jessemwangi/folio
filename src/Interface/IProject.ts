@@ -23,6 +23,7 @@ export interface IProject {
   contributions?: string[];
   note?: string;
   figures?: IProjectFigure[];
+  extraLinks?: { label: string; url: string }[];
   
   //URLs
   liveSiteUrl?: string;
