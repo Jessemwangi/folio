@@ -2,7 +2,9 @@ import Contact from "./Components/Contact"
 import Footer from "./Components/Footer"
 import Header from "./Components/Header"
 import Hero from "./Components/Hero"
+import HowIDeliver from "./Components/HowIDeliver"
 import ProjectsList from "./Components/ProjectsList"
+import WorkingWithAI from "./Components/WorkingWithAI"
 
 function App() {
 
@@ -14,6 +16,8 @@ function App() {
       <main className="container mx-auto max-w-5xl px-4 py-8">
         <Hero />
           <ProjectsList />
+          <HowIDeliver />
+          <WorkingWithAI />
           <Contact />
       </main>
       <Footer />

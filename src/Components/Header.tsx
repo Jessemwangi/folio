@@ -21,6 +21,18 @@ const Header: React.FC = () => {
               Projects
             </a>
             <a
+              href="#delivery"
+              className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+            >
+              Process
+            </a>
+            <a
+              href="#ai"
+              className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+            >
+              AI
+            </a>
+            <a
               href="#contact"
               className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
             >
