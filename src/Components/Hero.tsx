@@ -23,11 +23,17 @@ const Hero = () => {
               to deployment, using full-stack engineering and AI-assisted development.
             </p>
 
-            <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
-              <li><span className="font-semibold text-gray-900 dark:text-gray-100">Now:</span> Technical Lead (part-time), MedTale UK</li>
-              <li>Founder &amp; CTO, TechSynergy · Researcher, PaxVal</li>
-              <li>Helsinki, Finland</li>
-            </ul>
+            <div className="text-sm text-gray-600 dark:text-gray-400">
+              <p className="font-semibold uppercase tracking-wide text-gray-900 dark:text-gray-100">
+                Currently
+              </p>
+              <ul className="mt-1 space-y-1">
+                <li>Technical Lead, part-time (MedTale UK)</li>
+                <li>Founder &amp; CTO (TechSynergy)</li>
+                <li>Researcher (PaxVal)</li>
+              </ul>
+              <p className="mt-2">Based in Helsinki, Finland</p>
+            </div>
           </div>
 
           <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
