@@ -1,9 +1,28 @@
+export type ProjectCategory = "featured" | "earlier";
+export type ProjectStatus = "live" | "ongoing" | "paused" | "completed";
+
+export interface IProjectFigure {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 export interface IProject {
   id: number;
   name: string;
   description: string;
   stack: string[];
   image: string;
+  category: ProjectCategory;
+
+  // Case-study fields (all optional so earlier work can stay short)
+  status?: ProjectStatus;
+  period?: string;
+  role?: string;
+  challenge?: string;
+  contributions?: string[];
+  note?: string;
+  figures?: IProjectFigure[];
   
   //URLs
   liveSiteUrl?: string;

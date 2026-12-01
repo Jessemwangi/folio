@@ -3,29 +3,96 @@ const gitUrl = "https://github.com/Jessemwangi";
 
 export const projects: IProject[] = [
   {
-  id: 1,
-  name: "Hillrock Resource Ltd - HR & Consulting Platform",
-  description: "A full-stack HR and business consulting platform with a public-facing website and an admin dashboard. Built with Next.js, MongoDB, and Tailwind CSS to provide scalable, secure, and modern HR solutions.",
-  stack: ["Next.js", "React", "MongoDB", "Tailwind CSS"],
-  image: "/assets/hillrock_wide.png",
-  liveSiteUrl: "https://hillrock-new.vercel.app/",
-  adminUrl: "https://hillrock-new.vercel.app/Admin",
-  sourceCodeUrl: `${gitUrl}/hillrock_new`
-},
+    id: 7,
+    name: "MedTale UK",
+    category: "featured",
+    status: "ongoing",
+    period: "Aug 2025 – Present",
+    role: "Technical Lead – DevOps, Security & Validation (part-time contract)",
+    description:
+      "Technical lead for the DevOps, security and validation work on a UK medical IoT platform. Moved it from Heroku to a Docker Compose stack on Hetzner with automated releases, and prepared the security gap assessment and validation documentation.",
+    challenge:
+      "Take a medical IoT platform built by an external development team from a basic Heroku deployment to a repeatable, documented production setup, and prepare the security and validation documentation.",
+    contributions: [
+      "Migrated the Java/Spring Boot API, PHP/Swoole device server, MariaDB, Redis and RabbitMQ to Docker Compose on Hetzner.",
+      "Automated releases with GitHub Actions; added health checks, restart policies, resource limits and non-root containers.",
+      "Prepared a UK security and data-protection gap assessment and keep the findings log, closing items only once fixes are verified.",
+      "Prepared the validation documentation and review the vendor's OQ/PQ.",
+      "Coordinate fixes and releases with the external team across time zones.",
+    ],
+    note: "Assessment and validation work is in progress.",
+    stack: ["Docker", "GitHub Actions", "Java / Spring Boot", "RabbitMQ", "Hetzner"],
+    image: "/assets/MedTale_500px-01.png",
+  },
   {
-    id: 2,
-    name: "Government Job & Recruitment System",
-    description: "A comprehensive full-stack system for a county government to manage job applications, selection, and recruitment processes. Built with a .NET backend, SQL Server, and SQL Reporting Server.",
-    stack: [".NET", "VB.NET", "SQL Server", "SSRS", "JavaScript"],
-    image: "/assets/jobs.png",
-    liveSiteUrl: "https://jobs.uasingishu.go.ke/",
-    sourceCodeUrl: "#", 
+    id: 6,
+    name: "TechSynergy",
+    category: "featured",
+    status: "live",
+    period: "Jun 2023 – Present",
+    role: "Founder & CTO",
+    description:
+      "A talent marketplace connecting businesses with African developers and designers, and a delivery team that builds client web applications. I lead the team and the architecture, and build the back end and front ends.",
+    challenge:
+      "Connect businesses with African developers and designers, and deliver client web applications from one small cross-functional team.",
+    contributions: [
+      "Lead a small team of developers and a designer, from requirements and technical specifications to deployment.",
+      "Architected and built the platform back end with LinkedIn sign-in, TOTP two-factor authentication, sessions and role-based access.",
+      "Co-developed the payment service: Flutterwave payments and webhooks, ledger entries, Redis rate limiting and BullMQ jobs.",
+      "Set the team's engineering practice: Git workflow, code review, Jest/Supertest tests and Husky pre-commit checks.",
+    ],
+    stack: ["Node.js", "TypeScript", "Strapi", "PostgreSQL", "React / Next.js"],
+    image: "/assets/techsynergy_wide.png",
+    liveSiteUrl: "https://techsynergy.io",
+  },
+  {
+    id: 8,
+    name: "PaxVal",
+    category: "featured",
+    status: "ongoing",
+    period: "Sep 2026 – Present",
+    role: "Founder & researcher (self-funded)",
+    description:
+      "Self-funded R&D on a passenger-level cash-risk layer for existing CT/X-ray baggage screening. A reproducible Python simulation tests four pre-registered hypotheses; two were confirmed and two rejected, and the negative results are reported.",
+    challenge:
+      "Test whether banknotes in baggage can be told apart from similar materials using the measurements CT/X-ray screening already produces, relevant to EU cash-declaration controls (Regulation (EU) 2018/1672).",
+    contributions: [
+      "Built a reproducible, physics-based simulation in Python (NumPy, SciPy, Matplotlib, xraydb) with automated tests.",
+      "Pre-registered four hypotheses before running them: H1 and H3 confirmed, H2 and H4 rejected.",
+      "Separation is AUC ≥ 0.99 against eight simulated material classes, except one narrow band of metallic-ink loading (AUC 0.56).",
+      "Footprint matching closes that gap in simulation, at 99.6% detection with ≤ 0.1% false alarms.",
+    ],
+    note: "Simulation only, conditional TRL 3, and the study is ongoing. It has not been validated on a real scanner, and the metallic-ink loading and bulk densities are assumptions.",
+    figures: [
+      {
+        src: "/assets/paxval-blind-band.png",
+        alt: "Chart of separation reliability against metallic ink loading, with a narrow blind band where reliability drops below the pass threshold",
+        caption: "Where the method fails: reliability drops inside a narrow metallic-ink band.",
+      },
+      {
+        src: "/assets/paxval-plain-map.png",
+        alt: "Map of simulated materials by composition and packing density, with money in its own region",
+        caption: "In simulation, money sits in its own region: tightly packed but chemically light.",
+      },
+    ],
+    stack: ["Python", "NumPy / SciPy", "Matplotlib", "xraydb", "pytest"],
+    image: "/assets/paxval-blind-band.png",
   },
   {
     id: 3,
-    name: "Ujuzi STEMEX - Design Thinking in STEM Education",
-    description: "A multi-platform web application revolutionizing STEM education by integrating design thinking and hands-on learning kits. The system includes a guardian/agent platform for managing subscriptions and students, a learner platform for accessing interactive STEM courses and device documentation, an admin dashboard for managing content, and a Strapi-powered headless CMS backend.",
-    stack: ["React", "Redux", "TypeScript", "Vite", "Tailwind CSS", "Material UI", "SCSS", "Strapi", "PostgreSQL"],
+    name: "Ujuzi STEMEX",
+    category: "featured",
+    status: "live",
+    role: "Full-stack developer",
+    description:
+      "A STEM-education platform built around design thinking and hands-on learning kits: a guardian app for subscriptions and students, a learner app for courses and device documentation, an admin dashboard and a Strapi back end.",
+    challenge:
+      "Give a STEM-education business one system for guardians, learners and administrators.",
+    contributions: [
+      "Built the guardian, learner and admin front ends in React and TypeScript.",
+      "Set up the Strapi and PostgreSQL back end that serves all three apps.",
+    ],
+    stack: ["React", "TypeScript", "Vite", "Strapi", "PostgreSQL"],
     image: "/assets/ujuzi_wide.png",
     liveSiteUrl: "https://ujuzi.io",
     learnerUrl: "https://learn.ujuzi.io/",
@@ -34,25 +101,51 @@ export const projects: IProject[] = [
     sourceCode: {
       guardian: `${gitUrl}/UjuziSchool`,
       learner: `${gitUrl}/ujuziLearn`,
-      admin: `${gitUrl}/ujuziAdmin`,
       backend: `${gitUrl}/ujuziapi`,
-    }
-  }
-  ,
-{
-  id: 6,
-  name: "TechSynergy - Tech Talent & Project Ecosystem",
-  description: "A comprehensive platform connecting aspiring tech professionals with industry mentors and companies. Features include multi-provider authentication, project onboarding, talent screening, and a microservices architecture with Strapi headless CMS. Built to democratize access to real-world project experiences and create a symbiotic ecosystem for learning, innovation, and growth.",
-  stack: ["React", "Redux", "TypeScript", "Strapi", "PostgreSQL", "Node.js", "Cloudinary", "AWS S3", "OAuth2", "JWT"],
-  image: "/assets/techsynergy_wide.png",
-  liveSiteUrl: "https://techsynergy.io",
-  adminUrl: "https://admin.techsynergy.io/",
-  backendUrl: "https://server.techsynergy.io/",
-},
+    },
+  },
+  {
+    id: 1,
+    name: "Hillrock Resource",
+    category: "featured",
+    status: "paused",
+    role: "Full-stack developer (remote)",
+    description:
+      "An HR consulting platform for a Kenya-based company, with a public website and an admin dashboard that includes job posting. A remote engagement, currently paused by the client for financial reasons.",
+    challenge:
+      "Give a Kenya-based HR consulting firm a public website and an admin dashboard to publish and manage job posts.",
+    contributions: [
+      "Built the public site and the admin dashboard with Next.js and TypeScript.",
+      "Used MongoDB for data and Cloudinary for media.",
+    ],
+    stack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS", "Cloudinary"],
+    image: "/assets/hillrock_wide.png",
+    liveSiteUrl: "https://www.hillrockresource.co.ke",
+  },
+  {
+    id: 2,
+    name: "County Jobs & Recruitment Portal",
+    category: "featured",
+    status: "live",
+    role: "System Developer / Section Head, County Government of Uasin Gishu",
+    description:
+      "The county government's online jobs and recruitment portal, which I designed, built, tested and documented end to end.",
+    challenge:
+      "Give a county government one online system for publishing jobs, receiving applications and running recruitment.",
+    contributions: [
+      "Designed, built, tested and documented the portal in C#/VB.NET with ASP.NET, Entity Framework and SQL Server.",
+      "Put the core logic in SQL Server stored procedures, views, functions and triggers.",
+    ],
+    stack: ["C#", "VB.NET", "ASP.NET", "Entity Framework", "SQL Server"],
+    image: "/assets/jobs.png",
+    liveSiteUrl: "https://jobs.uasingishu.go.ke/",
+  },
   {
     id: 4,
-    name: "BeInformed - News Platform",
-    description: "A full-stack platform for publishing and sharing news articles across categories. Features include user authentication, content creation/editing, and image uploads.",
+    name: "BeInformed",
+    category: "earlier",
+    description:
+      "A news platform for publishing articles across categories, with user authentication, content editing and image uploads.",
     stack: ["React", "Node.js", "Express", "MongoDB", "REST API"],
     image: "/assets/beinformed.png",
     liveSiteUrl: "https://beinformed.onrender.com/",
@@ -60,11 +153,12 @@ export const projects: IProject[] = [
   },
   {
     id: 5,
-    name: "BOOKMARK API",
-    description: "A robust C# and .NET API for managing bookmarks and categories. Designed with a repository pattern and uses an in-memory database for testing and easy deployment.",
+    name: "Bookmark API",
+    category: "earlier",
+    description:
+      "A C#/.NET API for managing bookmarks and categories, using the repository pattern and an in-memory database.",
     stack: ["C#", ".NET", "REST API", "Entity Framework", "Swagger"],
     image: "/assets/endpoints.jpg",
-    liveSiteUrl: "#",
     sourceCodeUrl: `${gitUrl}/Bookmark`,
-  }
+  },
 ];
