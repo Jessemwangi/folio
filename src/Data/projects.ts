@@ -113,6 +113,7 @@ export const projects: IProject[] = [
     name: "Hillrock Resource",
     category: "featured",
     status: "paused",
+    period: "Oct 2024 – Aug 2026",
     role: "Full-stack developer (remote)",
     description:
       "An HR consulting platform for a Kenya-based company, with a public website and an admin dashboard that includes job posting. A remote engagement, currently paused by the client for financial reasons.",
@@ -132,9 +133,10 @@ export const projects: IProject[] = [
     name: "County Jobs & Recruitment Portal",
     category: "featured",
     status: "live",
+    period: "2017 – Dec 2022",
     role: "System Developer / Section Head, County Government of Uasin Gishu",
     description:
-      "The county government's online jobs and recruitment portal, which I designed, built, tested and documented end to end.",
+      "The county government's online jobs and recruitment portal, which I designed, built, tested and documented end to end, then supported until 2022.",
     challenge:
       "Give a county government one online system for publishing jobs, receiving applications and running recruitment.",
     contributions: [
@@ -161,7 +163,7 @@ export const projects: IProject[] = [
       "Built front-end features in React, Vite, TypeScript and MUI as a freelancer, including PDF generation with jsPDF.",
     ],
     stack: ["React", "Vite", "TypeScript", "MUI", "jsPDF"],
-    image: "/assets/unelma-pay.png",
+    image: "/assets/unelma-pay.jpg",
     liveSiteUrl: "https://unelmapay.com.np/login",
   },
   {
